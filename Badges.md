@@ -16,7 +16,7 @@ You will add the main params:
 | title | string | title text | `&title=hello` | true |
 | sub | string | subtitle text | `&sub=world` | true |
 | icon | string | icon image | `&icon=github` | false |
-| ico | string or hex | icon color | `&ico=000` or  `&icon=black` | false |
+| ico | string or hex | icon color | `&ico=000` or  `&ico=black` | false |
 | ltc | string or hex | title color | `&ltc=000` or  `&ltc=black` | false |
 | rtc | string or hex | subtitle color | `&rtc=000` or  `&rtc=black` | false |
 | lco | string or hex | icon background color | `&lco=000` or  `&lco=black` | false |

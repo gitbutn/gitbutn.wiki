@@ -5,7 +5,7 @@
 >without linking ` ![my awesome readme](https:// <copied url> ) `
 
 ## Editing from url:
->#### After`https://img.gitbutn.io/svg/?` add any of the params
+>#### After`https://img.gitbutn.io/button/?` add any of the params
 
  
 | Param | Type | For | exp | required |
@@ -17,5 +17,5 @@
 | tc | string or hex | title color | `&tc=000` or  `&tc=black` | false |
 | sc | string or hex | subtitle color | `&sc=000` or  `&sc=black` | false |
 | size | string | button size | `&size=lg` or `&size=md` or `&size=sm` | false |
-| ibgc | string or hex | icon background color | `&ibgc=000` or  `&ibgc=black` | false |
-| tbgc | string or hex | title and subtitle background color | `&tbgc=000` or  `&tbgc=black` | false |
+| lco | string or hex | icon background color | `&lco=000` or  `&lco=black` | false |
+| rco | string or hex | title and subtitle background color | `&rco=000` or  `&rco=black` | false |

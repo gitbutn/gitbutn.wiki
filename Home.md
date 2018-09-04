@@ -10,15 +10,15 @@
 
 ## Examples:
 >### Buttons:
-![alt Gitbutn](https://img.gitbutn.io/svg/?&title=Gitbutn&sub=Button&icon=gitbutn&icx=fff&ibgx=412f7f&tbgx=7941f4&tcx=fff&scx=fff) ![Gitbutn](https://img.gitbutn.io/svg/?&title=Gitbutn&sub=Button&icon=gitbutn&icx=fff&ibgx=412f7f&tbgx=7941f4&tcx=fff&scx=fff&size=md) ![Gitbutn](https://img.gitbutn.io/svg/?&title=Gitbutn&sub=Button&icon=gitbutn&icx=fff&ibgx=412f7f&tbgx=7941f4&tcx=fff&scx=fff&size=sm)
+![alt Gitbutn](https://img.gitbutn.io/button/?&title=Gitbutn&sub=Button&icon=gitbutn&ico=fff&lco=412f7f&rco=7941f4&tc=fff&sc=fff) ![Gitbutn](https://img.gitbutn.io/button/?&title=Gitbutn&sub=Button&icon=gitbutn&ico=fff&lco=412f7f&rco=7941f4&tc=fff&sc=fff&size=md) ![Gitbutn](https://img.gitbutn.io/button/?&title=Gitbutn&sub=Button&icon=gitbutn&ico=fff&lco=412f7f&rco=7941f4&tc=fff&sc=fff&size=sm)
 
 
 >### Badges:
-![Gitbutn Badge](https://img.gitbutn.io/badges/?&title=Gitbutn&sub=Badge&icon=gitbutn&lco=4d4782&rco=665eb5&ltc=fff) ![Gitbutn Badge](https://img.gitbutn.io/badges/?&title=Fork%20Icon%20and%20more%20icons%20you%20will%20find&sub=Gitbutn&icon=fork&lco=a8665c&rco=8c4350&ltc=fff) ![Gitbutn npm](https://img.gitbutn.io/badges/?&title=crcmop&sub=Gitbutn&icon=npm&lco=E34A49&rco=f2f2f2&ltc=fff&rtc=E34A49) ![Gitbutn yarn](https://img.gitbutn.io/badges/?&title=crcmop&sub=Gitbutn&icon=yarn&lco=34919e&rco=f2f2f2&ltc=fff&rtc=34919e)
+![Gitbutn Badge](https://img.gitbutn.io/badge/?&title=Gitbutn&sub=Badge&icon=gitbutn&lco=4d4782&rco=665eb5&ltc=fff) ![Gitbutn Badge](https://img.gitbutn.io/badge/?&title=Fork%20Icon%20and%20more%20icons%20you%20will%20find&sub=Gitbutn&icon=fork&lco=a8665c&rco=8c4350&ltc=fff) ![Gitbutn npm](https://img.gitbutn.io/badge/?&title=crcmop&sub=Gitbutn&icon=npm&lco=E34A49&rco=f2f2f2&ltc=fff&rtc=E34A49) ![Gitbutn yarn](https://img.gitbutn.io/badge/?&title=crcmop&sub=Gitbutn&icon=yarn&lco=34919e&rco=f2f2f2&ltc=fff&rtc=34919e)
 
 
 >## Flags:
-![Gitbutn flag](https://img.gitbutn.io/flags/?&flag=developer&fc=fff&bgc=44145e) ![Gitbutn flag](https://img.gitbutn.io/flags/?&flag=new&fc=fff&bgc=33639e) ![Gitbutn flag](https://img.gitbutn.io/flags/?&flag=you%20can%20add%20any%20text%20you%20want&fc=fff&bgc=339e53)
+![Gitbutn flag](https://img.gitbutn.io/flag/?&flag=developer&fc=fff&bgc=44145e) ![Gitbutn flag](https://img.gitbutn.io/flag/?&flag=new&fc=fff&bgc=33639e) ![Gitbutn flag](https://img.gitbutn.io/flag/?&flag=you%20can%20add%20any%20text%20you%20want&fc=fff&bgc=339e53)
 
 
 >## Hints:

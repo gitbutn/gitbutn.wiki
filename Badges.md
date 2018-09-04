@@ -11,13 +11,13 @@
 >#### After`https://img.gitbutn.io/badges/?`  
 You will add the main params:  
 
-| Param | Type | For | exp |
-| :---: | :---: | :---: | :---: |
-| title | string | title text | `&title=hello` |
-| sub | string | subtitle text | `&sub=world` |
-| icon | string | icon image | `&icon=github` |
-| ico | string or hex | icon color | `&ico=000` or  `&icon=black` |
-| ltc | string or hex | title color | `&ltc=000` or  `&ltc=black` |
-| rtc | string or hex | subtitle color | `&rtc=000` or  `&rtc=black` |
-| ibgc | string or hex | icon background color | `&ibgc=000` or  `&ibgc=black` |
-| tbgc | string or hex | title and subtitle background color | `&tbgc=000` or  `&tbgc=black` |
+| Param | Type | For | exp | required |
+| :---: | :---: | :---: | :---: | :---: |
+| title | string | title text | `&title=hello` | true |
+| sub | string | subtitle text | `&sub=world` | true |
+| icon | string | icon image | `&icon=github` | false |
+| ico | string or hex | icon color | `&ico=000` or  `&icon=black` | false |
+| ltc | string or hex | title color | `&ltc=000` or  `&ltc=black` | false |
+| rtc | string or hex | subtitle color | `&rtc=000` or  `&rtc=black` | false |
+| lco | string or hex | icon background color | `&lco=000` or  `&lco=black` | false |
+| rco | string or hex | title and subtitle background color | `&rco=000` or  `&rco=black` | false |

@@ -8,7 +8,7 @@
 >if you add the icon as `npm || yarn` this will call the version of the title you provided in badge and replace the subtitle with the version if it's found in `npmjs.com` if you want to disable it toggle the version button to false in Gitbutn.io, or from the long url just add `&ver=false`.
 
 ## Editing Badge from url:
->#### After`https://img.gitbutn.io/badges/?`  
+>#### After`https://img.gitbutn.io/badge/?`  
 You will add the main params:  
 
 | Param | Type | For | exp | required |

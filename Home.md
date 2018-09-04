@@ -27,6 +27,7 @@
 ![Gitbutn hint](https://img.gitbutn.io/hint/?txt=you%20can%20add%20any%20text&type=info) ![Gitbutn hint](https://img.gitbutn.io/hint/?txt=you%20can%20add%20any%20text&type=warning) ![Gitbutn hint](https://img.gitbutn.io/hint/?txt=you%20can%20add%20any%20text&type=danger) ![Gitbutn hint](https://img.gitbutn.io/hint/?txt=you%20can%20add%20any%20text&type=success)
 
 >## Small Buttons:
+
 ![alt gitbutn](https://img.gitbutn.io/btn/?&icon=github2&ic=ffffff&bgc=222222)
 ![alt gitbutn](https://img.gitbutn.io/btn/?&icon=twitter&ic=fff&bgc=79a5d2)
 ![alt gitbutn](https://img.gitbutn.io/btn/?&icon=patreon&ic=fff&bgc=e8715c)
@@ -34,4 +35,4 @@
 ![alt gitbutn](https://img.gitbutn.io/btn/?&icon=git&ic=ffffff&bgc=df6045)
 ![alt gitbutn](https://img.gitbutn.io/btn/?&icon=react&ic=ffffff&bgc=40b3bf)
 ![alt gitbutn](https://img.gitbutn.io/btn/?&icon=yarn&ic=ffffff&bgc=4386b2)
-![alt gitbutn](https://img.gitbutn.io/btn/?&icon=npm&ic=bb433d&bgc=f2f2f2) and you can also ass any color and icon.
+![alt gitbutn](https://img.gitbutn.io/btn/?&icon=npm&ic=bb433d&bgc=f2f2f2) <p align="center">and you can also add any color and icon you want.</p>

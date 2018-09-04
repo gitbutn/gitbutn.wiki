@@ -1,1 +1,1 @@
-**[Create One](https://www.google.com)**
+<a href="http://example.com/" target="_blank">Create One</a>

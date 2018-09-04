@@ -1,1 +1,1 @@
-<a href="http://example.com/" target="_blank">Create One</a>
+<a href="http://google.com/" target="_blank">Create One</a>

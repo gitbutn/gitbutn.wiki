@@ -1,6 +1,7 @@
-### After You make one [Gitbutn.io](https://gitbutn.io/) you can add it any where after you copy the URL.
+### After You make one in [Gitbutn.io](https://gitbutn.io/) you can add it any where after you copy the URL.
 
-### Example:
->in README.md add img with linking ` [![alt my awesome readme](https:// <copied url> )(<Link To Any Where>)] `  
->without linking ` ![my awesome readme](https:// <copied url> ) `
+#### Examples:
+Image without linking `![alt img](https://img.gitbutn.io/....)`  ![alt crcmop](https://u.gitbutn.io/lxr1R6gVl)  
+
+Image with linking `[![alt linked](https://img.gitbutn.io/....)](http://url)` [![alt crcmop](https://u.gitbutn.io/lxr1R6gVl)](https://gitbutn.io)
 

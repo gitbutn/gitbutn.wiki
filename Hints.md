@@ -2,11 +2,12 @@
 ### Example:
 >in README.md add img with linking ` [![alt my awesome readme](https:// <copied url> )(<Link To Any Where>)] `  
 >without linking ` ![my awesome readme](https:// <copied url> ) `
+> This One is add more clear content on your README.md.
 
-### Hints:
->if you add the icon as `npm || yarn` this will call the version of the title you provided in badge and replace the subtitle with the version if it's found in `npmjs.com` if you want to disable it toggle the version button to false in Gitbutn.io, or from the long url just add `&ver=false`.
-
-## Editing Badge from url:
+EXP:  
+![alt warning](https://img.gitbutn.io/hint/?&type=success&txt=Here%20IS%20My%20Success%20Message)  
+URL: `https://img.gitbutn.io/hint/?&type=success&txt=Here%20IS%20My%20Success%20Message`
+## Editing Hints from url:
 >#### After`https://img.gitbutn.io/hint/?`  
 You will add the main params:  
 

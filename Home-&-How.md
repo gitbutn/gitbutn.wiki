@@ -1,7 +1,9 @@
 # Gitbutn
 >Will help you to make your own **button**, **badge**, **hint**, **flag**, and **small buttons** and provide smll url for it, and you can edit the colors or text or icons from the url.
 
-### Gitbutn will generate a short **url** after you create one in [Gitbutn.io](https://gitbutn.io/) it will work if don't want the long **url**, or you can use [Gitbutn shortener](https://gitbutn.io/shorty)  to simplify your link.
+### [Gitbutn.io](https://gitbutn.io/) will generate a short **url** after you create one. 
+you can use it as img also `![alt somthing](https://u.gitbutn.io/XL8WQ5jB8)`, if you don't need the long **url**  
+or you can use [Gitbutn shortener](https://gitbutn.io/shorty)  to simplify your link.
 
 ## How To Make One:
 [Gitbutn.io](https://gitbutn.io/) will make it easy to design it:
